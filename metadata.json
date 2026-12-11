@@ -1,0 +1,6 @@
+{
+  "name": "OLED Music Bridge",
+  "description": "Native Android companion app that reads active media playback metadata and streams it over USB OTG serial to an Arduino Uno R3 and 0.96-inch SSD1306 OLED display.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

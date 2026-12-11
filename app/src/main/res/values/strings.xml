@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">OLED Music Bridge</string>
+    <string name="notification_listener_label">OLED Music Bridge Media Reader</string>
+    <string name="bridge_channel_name">USB OLED Bridge</string>
+    <string name="bridge_channel_description">Keeps the USB serial music bridge active for your Arduino SSD1306 OLED display</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_hardware">Hardware</string>
+    <string name="tab_settings">Settings</string>
+</resources>

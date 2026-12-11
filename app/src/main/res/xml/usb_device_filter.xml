@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Arduino Uno R3 (ATmega16U2) -->
+    <usb-device vendor-id="9025" product-id="67" />
+    <usb-device vendor-id="9025" product-id="1" />
+    <usb-device vendor-id="10755" product-id="67" />
+    <usb-device vendor-id="9025" />
+    <usb-device vendor-id="10755" />
+
+    <!-- Standard USB CDC-ACM Communication Devices -->
+    <usb-device class="2" subclass="2" />
+    <usb-device class="2" />
+
+    <!-- Common USB-to-Serial Adapters (FTDI, CP210x, CH340, PL2303) -->
+    <usb-device vendor-id="1027" />
+    <usb-device vendor-id="4292" />
+    <usb-device vendor-id="6790" />
+    <usb-device vendor-id="1659" />
+</resources>
